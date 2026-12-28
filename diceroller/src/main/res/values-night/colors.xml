@@ -1,0 +1,9 @@
+<resources>
+    <color name="app_background">#1C1920</color>
+    <color name="ink">#EEE6F2</color>
+    <color name="primary">#D4B8F5</color>
+    <color name="on_primary">#39204F</color>
+    <color name="card">#352D42</color>
+    <color name="muted">#C9BBD4</color>
+    <color name="accent">#4E3A62</color>
+</resources>
